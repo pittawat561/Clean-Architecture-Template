@@ -1,0 +1,22 @@
+## .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+
+## Rider
+.idea/
+
+## Publish / build output
+publish/
+*.pdb
+
+## User secrets / env
+*.env
+appsettings.*.local.json
+
+## OS
+.DS_Store
+Thumbs.db
